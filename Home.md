@@ -1,7 +1,7 @@
-```markdown
+
 # 🏠 **Inici - DAW06: Desplegament d'Aplicacions Web**
 
-Benvinguts al repositori de treball per a la **UF06 de DAW: Desplegament d'Aplicacions Web**. Aquesta wiki recull les instruccions essencials i les bones pràctiques per gestionar correctament el nostre projecte, integrant eines com Git, GitHub, PHP, Java i documentació automàtica.
+Benvinguts al repositori de treball per a la **UT06 de DAW: Desplegament d'Aplicacions Web**. Aquesta wiki recull les instruccions essencials i les bones pràctiques per gestionar correctament el nostre projecte, integrant eines com Git, GitHub, PHP, Java i documentació automàtica.
 
 ---
 
@@ -9,8 +9,8 @@ Benvinguts al repositori de treball per a la **UF06 de DAW: Desplegament d'Aplic
 
 | Repositori | Descripció |
 |-----------|------------|
-| [DAW-java-app](https://github.com/el_tuo_usuari/DAW-java-app) | Aplicació Java documentada amb JavaDoc. |
-| [DAW-php-app](https://github.com/el_tuo_usuari/DAW-php-app) | Aplicació PHP importada amb fork, documentada amb phpDocumentor. |
+| [DAW-java-app](https://github.com/Massimuss/DAW-java-app) | Aplicació Java documentada amb JavaDoc. |
+| [DAW-php-app](https://github.com/Massimuss/DAW-php-app) | Aplicació PHP importada amb fork, documentada amb phpDocumentor. |
 
 ---
 
